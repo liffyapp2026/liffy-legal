@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIFFY — Privacy Policy / Maxfiylik siyosati</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #0a0a14; color: #d7d7e3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65; font-size: 16px;
+    }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 48px 22px 80px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; flex-wrap: wrap; }
+    h1 { color: #a855f7; font-size: 30px; margin: 0 0 4px; }
+    h2 { color: #c9b3ff; font-size: 21px; margin: 38px 0 10px; }
+    h3 { color: #e9e9f2; font-size: 17px; margin: 22px 0 6px; }
+    p, li { color: #b8b8c8; }
+    a { color: #a855f7; }
+    .meta { color: #7a7a90; font-size: 14px; margin-bottom: 26px; }
+    .toggle { display: flex; gap: 8px; }
+    .toggle button {
+      background: #15151f; border: 1px solid #26263a; color: #d7d7e3;
+      padding: 8px 16px; border-radius: 50px; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .toggle button.active { background: #a855f7; border-color: #a855f7; color: #fff; }
+    .nav { margin-bottom: 24px; }
+    .nav a { font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid #26263a; vertical-align: top; }
+    th { background: #15151f; color: #e9e9f2; }
+    .box { background: #15151f; border: 1px solid #26263a; border-radius: 14px; padding: 14px 18px; margin: 16px 0; }
+    .lang-uz { display: none; }
+    footer { color: #5a5a70; font-size: 13px; border-top: 1px solid #26263a; margin-top: 48px; padding-top: 20px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>LIFFY</h1></div>
+    <div class="toggle">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-uz" onclick="setLang('uz')">O‘zbek</button>
+    </div>
+  </header>
+  <div class="nav"><a href="./index.html">← Home</a> · <a href="./terms.html">Terms of Service</a></div>
+
+  <!-- ════════════════════════ ENGLISH ════════════════════════ -->
+  <section class="lang-en">
+    <h2 style="margin-top:8px">Privacy Policy</h2>
+    <p class="meta">Last updated: 2 June 2026 · App: LIFFY</p>
+
+    <p>This Privacy Policy explains how <strong>LIFFY</strong> (“we”, “us”, the “App”) — a personal life-management mobile application developed by an independent developer — collects, uses, and protects your information. By using LIFFY you agree to this Policy.</p>
+
+    <h2>1. Who we are</h2>
+    <p>LIFFY is an independent app that helps you manage daily tasks, schedule, budget, health habits, screen time, and includes an AI assistant. Contact: <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a>.</p>
+
+    <h2>2. Information we collect</h2>
+    <h3>2.1 Account information</h3>
+    <p>When you register, we collect your <strong>email address</strong>, <strong>name</strong>, chosen <strong>language</strong>, and a <strong>password</strong> (stored only as a one-way hash — we never see or store your plain password).</p>
+
+    <h3>2.2 Data stored only on your device</h3>
+    <p>Most of your content stays <strong>locally on your phone</strong> and is never uploaded to our servers, including: your task names and notes, budget and expense details, schedule blocks, health logs (water, meals, sleep, mood), screen-time / app-usage statistics, and your AI chat history.</p>
+
+    <h3>2.3 Data synced to our server</h3>
+    <p>To keep your progress across devices and power the leaderboard, we sync <strong>aggregated daily summaries only</strong> — counts and scores such as number of tasks completed, water amount, meals/skincare/schedule counts, sleep hours, mood (1–5), and a daily score. We do <strong>not</strong> upload the underlying details (task names, expense lines, message contents).</p>
+
+    <h3>2.4 Information you send to the AI assistant</h3>
+    <p>When you use the AI assistant, the content you provide is sent through our secure backend to <strong>Google (Gemini API)</strong> for processing, including: text messages, voice recordings (for speech-to-text), and food photos (for nutrition estimates). If you enable automatic expense tracking, the text of <strong>matching bank SMS messages</strong> is also sent to the AI to extract the amount and merchant. AI reply text may be sent to a <strong>text-to-speech provider</strong> (ElevenLabs or Microsoft Azure) to generate the spoken voice.</p>
+
+    <h3>2.5 Permissions and why we use them</h3>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td>Microphone</td><td>Record your voice for the AI assistant (only while you hold/tap the mic).</td></tr>
+      <tr><td>Camera / Photos</td><td>Take or pick a food photo for nutrition analysis.</td></tr>
+      <tr><td>SMS (read/receive)</td><td><strong>Optional.</strong> Detect bank-transaction SMS to auto-add expenses. SMS are filtered on your device; only likely bank messages are processed, and they are not stored on our servers.</td></tr>
+      <tr><td>Usage access / installed apps</td><td>Show your screen-time statistics. This data stays on your device.</td></tr>
+      <tr><td>Notifications / exact alarm / overlay</td><td>Deliver reminders and alarms at the times you set.</td></tr>
+    </table>
+
+    <h2>3. How we use your information</h2>
+    <ul>
+      <li>To create and secure your account and sign you in.</li>
+      <li>To sync and back up your progress, and show rankings.</li>
+      <li>To provide AI features (chat, voice, food and SMS analysis).</li>
+      <li>To send reminders and account emails (verification, password reset).</li>
+      <li>To maintain, debug, and improve the App.</li>
+    </ul>
+    <p>We do <strong>not</strong> sell your personal data, and we do <strong>not</strong> use it for third-party advertising.</p>
+
+    <h2>4. Third-party services (sub-processors)</h2>
+    <p>We rely on the following providers, who process data only to deliver their service:</p>
+    <table>
+      <tr><th>Provider</th><th>Purpose</th></tr>
+      <tr><td>Google (Gemini API)</td><td>AI: chat, voice transcription, food/SMS analysis</td></tr>
+      <tr><td>ElevenLabs / Microsoft Azure</td><td>Text-to-speech (AI voice)</td></tr>
+      <tr><td>MongoDB Atlas</td><td>Database (account + synced summaries)</td></tr>
+      <tr><td>Render</td><td>Backend server hosting</td></tr>
+      <tr><td>Brevo / Resend</td><td>Sending account emails</td></tr>
+      <tr><td>Expo / Google Play Services</td><td>App updates and push notifications</td></tr>
+    </table>
+
+    <h2>5. Data retention</h2>
+    <p>We keep your account and synced summaries until you delete your account. Data you keep only on your device is removed when you clear it in the App (Settings → reset) or uninstall the App. AI providers may retain inputs briefly to deliver and secure their service per their own policies.</p>
+
+    <h2>6. Your rights & deleting your data</h2>
+    <ul>
+      <li><strong>On-device data:</strong> Settings → reset all data, or uninstall the App.</li>
+      <li><strong>Account &amp; synced data:</strong> request deletion any time by emailing <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a>; we will delete your account and associated server data.</li>
+      <li>You may access, correct, or export your data by contacting us.</li>
+    </ul>
+
+    <h2>7. Security</h2>
+    <p>Passwords are hashed, traffic is encrypted in transit (HTTPS), and AI keys are held only on our server — never inside the app. No method of transmission is 100% secure, but we take reasonable measures to protect your data.</p>
+
+    <h2>8. Children</h2>
+    <p>LIFFY is not directed to children under 13, and we do not knowingly collect data from them. If you believe a child has provided us data, contact us and we will remove it.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this Policy. Material changes will be reflected by the “Last updated” date above and, where appropriate, in the App.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions or requests: <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a>.</p>
+  </section>
+
+  <!-- ════════════════════════ O‘ZBEK ════════════════════════ -->
+  <section class="lang-uz">
+    <h2 style="margin-top:8px">Maxfiylik siyosati</h2>
+    <p class="meta">Oxirgi yangilanish: 2026-yil 2-iyun · Ilova: LIFFY</p>
+
+    <p>Ushbu Maxfiylik siyosati <strong>LIFFY</strong> (“biz”, “ilova”) — yakka ishlab chiquvchi tomonidan yaratilgan shaxsiy hayot menejeri ilovasi — sizning ma’lumotlaringizni qanday to‘plashi, ishlatishi va himoya qilishini tushuntiradi. LIFFY’dan foydalanish orqali siz ushbu siyosatga rozilik bildirasiz.</p>
+
+    <h2>1. Biz kimmiz</h2>
+    <p>LIFFY — kundalik vazifalar, jadval, byudjet, sog‘liq odatlari, ekran vaqtini boshqarishga yordam beradigan va AI yordamchiga ega mustaqil ilova. Aloqa: <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a>.</p>
+
+    <h2>2. Biz to‘playdigan ma’lumotlar</h2>
+    <h3>2.1 Akkaunt ma’lumotlari</h3>
+    <p>Ro‘yxatdan o‘tganingizda <strong>email manzilingiz</strong>, <strong>ismingiz</strong>, tanlagan <strong>tilingiz</strong> va <strong>parolingiz</strong> (faqat bir tomonlama hash ko‘rinishida saqlanadi — biz parolingizni ochiq ko‘rinishda ko‘rmaymiz va saqlamaymiz) yig‘iladi.</p>
+
+    <h3>2.2 Faqat qurilmangizda saqlanadigan ma’lumotlar</h3>
+    <p>Kontentingizning katta qismi <strong>telefoningizning o‘zida</strong> saqlanadi va serverga yuborilmaydi, jumladan: vazifa nomlari va eslatmalar, byudjet va xarajat tafsilotlari, jadval bloklari, sog‘liq yozuvlari (suv, ovqat, uyqu, kayfiyat), ekran vaqti / ilova statistikasi va AI chat tarixi.</p>
+
+    <h3>2.3 Serverga sinxronlanadigan ma’lumotlar</h3>
+    <p>Taraqqiyotingizni qurilmalar aro saqlash va reyting (leaderboard) uchun biz faqat <strong>kunlik umumlashtirilgan natijalarni</strong> sinxronlaymiz — masalan, bajarilgan vazifalar soni, suv miqdori, ovqat/jadval sonlari, uyqu soatlari, kayfiyat (1–5) va kunlik ball. Asosiy tafsilotlarni (vazifa nomlari, xarajat satrlari, xabar matnlari) <strong>yuklamaymiz</strong>.</p>
+
+    <h3>2.4 AI yordamchiga yuboradigan ma’lumotlaringiz</h3>
+    <p>AI yordamchidan foydalanganda, siz bergan kontent xavfsiz backend orqali <strong>Google (Gemini API)</strong>’ga qayta ishlash uchun yuboriladi: matnli xabarlar, ovozli yozuvlar (matnga aylantirish uchun) va ovqat rasmlari (kaloriya bahosi uchun). Avtomatik xarajat hisobini yoqsangiz, <strong>mos keladigan bank SMS</strong> matni ham summa va do‘kon nomini ajratish uchun AI’ga yuboriladi. AI javob matni ovozli o‘qish uchun <strong>matn-nutq xizmatiga</strong> (ElevenLabs yoki Microsoft Azure) yuborilishi mumkin.</p>
+
+    <h3>2.5 Ruxsatlar va ulardan foydalanish sababi</h3>
+    <table>
+      <tr><th>Ruxsat</th><th>Sababi</th></tr>
+      <tr><td>Mikrofon</td><td>AI yordamchi uchun ovozingizni yozish (faqat mikrofon tugmasini bosib turganingizda).</td></tr>
+      <tr><td>Kamera / Rasmlar</td><td>Kaloriya tahlili uchun ovqat rasmini olish yoki tanlash.</td></tr>
+      <tr><td>SMS (o‘qish/qabul)</td><td><strong>Ixtiyoriy.</strong> Xarajatni avtomatik qo‘shish uchun bank SMS’larini aniqlash. SMS qurilmangizda filtrlanadi; faqat ehtimoliy bank xabarlari qayta ishlanadi va serverda saqlanmaydi.</td></tr>
+      <tr><td>Foydalanish statistikasi / ilovalar ro‘yxati</td><td>Ekran vaqti statistikasini ko‘rsatish. Bu ma’lumot qurilmangizda qoladi.</td></tr>
+      <tr><td>Bildirishnoma / aniq alarm / ustki oyna</td><td>Siz belgilagan vaqtlarda eslatma va alarmlarni yetkazish.</td></tr>
+    </table>
+
+    <h2>3. Ma’lumotlardan qanday foydalanamiz</h2>
+    <ul>
+      <li>Akkauntingizni yaratish, himoyalash va tizimga kirish uchun.</li>
+      <li>Taraqqiyotingizni sinxronlash, zaxiralash va reytinglarni ko‘rsatish uchun.</li>
+      <li>AI imkoniyatlari (chat, ovoz, ovqat va SMS tahlili) uchun.</li>
+      <li>Eslatma va akkaunt xatlari (tasdiqlash, parolni tiklash) yuborish uchun.</li>
+      <li>Ilovani saqlash, xatolarni tuzatish va yaxshilash uchun.</li>
+    </ul>
+    <p>Biz shaxsiy ma’lumotlaringizni <strong>sotmaymiz</strong> va uchinchi tomon reklamasi uchun <strong>ishlatmaymiz</strong>.</p>
+
+    <h2>4. Uchinchi tomon xizmatlari</h2>
+    <p>Quyidagi provayderlardan foydalanamiz; ular ma’lumotni faqat o‘z xizmatini ko‘rsatish uchun qayta ishlaydi:</p>
+    <table>
+      <tr><th>Provayder</th><th>Maqsad</th></tr>
+      <tr><td>Google (Gemini API)</td><td>AI: chat, ovoz transkripsiyasi, ovqat/SMS tahlili</td></tr>
+      <tr><td>ElevenLabs / Microsoft Azure</td><td>Matn-nutq (AI ovozi)</td></tr>
+      <tr><td>MongoDB Atlas</td><td>Ma’lumotlar bazasi (akkaunt + umumlashtirilgan natijalar)</td></tr>
+      <tr><td>Render</td><td>Backend server hosting</td></tr>
+      <tr><td>Brevo / Resend</td><td>Akkaunt xatlarini yuborish</td></tr>
+      <tr><td>Expo / Google Play Services</td><td>Ilova yangilanishlari va push bildirishnomalar</td></tr>
+    </table>
+
+    <h2>5. Ma’lumotlarni saqlash muddati</h2>
+    <p>Akkaunt va sinxronlangan natijalaringizni siz akkauntni o‘chirmaguningizcha saqlaymiz. Faqat qurilmada saqlangan ma’lumot ilovada tozalaganingizda (Sozlamalar → tozalash) yoki ilovani o‘chirganingizda yo‘qoladi. AI provayderlari o‘z siyosatlariga ko‘ra kiritmalarni xizmatni ko‘rsatish uchun qisqa muddat saqlashi mumkin.</p>
+
+    <h2>6. Huquqlaringiz va ma’lumotni o‘chirish</h2>
+    <ul>
+      <li><strong>Qurilmadagi ma’lumot:</strong> Sozlamalar → barcha ma’lumotni tozalash, yoki ilovani o‘chirish.</li>
+      <li><strong>Akkaunt va server ma’lumoti:</strong> istalgan vaqtda <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a> ga yozib o‘chirishni so‘rang; biz akkauntingiz va unga bog‘liq server ma’lumotini o‘chiramiz.</li>
+      <li>Biz bilan bog‘lanib ma’lumotingizni ko‘rish, tuzatish yoki eksport qilishingiz mumkin.</li>
+    </ul>
+
+    <h2>7. Xavfsizlik</h2>
+    <p>Parollar hash qilinadi, trafik uzatishda shifrlanadi (HTTPS), AI kalitlari esa faqat serverimizda saqlanadi — ilova ichida emas. Hech bir uzatish usuli 100% xavfsiz emas, lekin biz ma’lumotingizni himoyalash uchun oqilona choralar ko‘ramiz.</p>
+
+    <h2>8. Bolalar</h2>
+    <p>LIFFY 13 yoshgacha bo‘lgan bolalarga mo‘ljallanmagan va biz ulardan bila turib ma’lumot yig‘maymiz. Agar bola bizga ma’lumot bergan deb hisoblasangiz, biz bilan bog‘laning — o‘chirib tashlaymiz.</p>
+
+    <h2>9. O‘zgarishlar</h2>
+    <p>Ushbu siyosatni yangilashimiz mumkin. Muhim o‘zgarishlar yuqoridagi “Oxirgi yangilanish” sanasida va kerak bo‘lsa ilovada aks etadi.</p>
+
+    <h2>10. Aloqa</h2>
+    <p>Savol yoki so‘rovlar: <a href="mailto:liffy.app.2026@gmail.com">liffy.app.2026@gmail.com</a>.</p>
+  </section>
+
+  <footer>© 2026 LIFFY · liffy.app.2026@gmail.com</footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll('.lang-en').forEach(e => e.style.display = l === 'en' ? 'block' : 'none');
+    document.querySelectorAll('.lang-uz').forEach(e => e.style.display = l === 'uz' ? 'block' : 'none');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+    document.getElementById('btn-uz').classList.toggle('active', l === 'uz');
+  }
+</script>
+</body>
+</html>
